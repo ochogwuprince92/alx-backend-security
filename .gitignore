@@ -1,0 +1,6 @@
+# Environment
+venv
+
+# Packages
+requirements.txt
+Pipfile
